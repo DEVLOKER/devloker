@@ -2,7 +2,7 @@
 
 # Hi, I'm Devloker 👋
 
-<img src="assets/brand/devloker-character.png" align="right" width="300" alt="Devloker character">
+<img src="assets/brand/devloker-hero-2048.jpg" align="right" width="300" alt="Devloker character">
 
 ### Software Engineer · TypeScript · Web · Mobile · Desktop
 
