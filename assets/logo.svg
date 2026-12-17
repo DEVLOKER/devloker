@@ -11,9 +11,9 @@
   <!-- continuous-improvement loop: 300deg arc with arrowhead -->
   <path d="M 256 76 A 180 180 0 1 1 100 166" fill="none" stroke="url(#g)" stroke-width="22" stroke-linecap="round"/>
   <path d="M 120 130 L 120 184 L 76 158 Z" fill="#22D3EE" stroke="#22D3EE" stroke-width="10" stroke-linejoin="round"/>
-  <!-- K = front bar + back chevron -->
-  <rect x="170" y="150" width="34" height="212" rx="17" fill="#22D3EE"/>
-  <path d="M 330 150 L 232 256 L 330 362" fill="none" stroke="#8B5CF6" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- D = front bar + back curve -->
+  <rect x="164" y="150" width="34" height="212" rx="17" fill="#22D3EE"/>
+  <path d="M 230 167 H 250 A 89 89 0 0 1 250 345 H 230" fill="none" stroke="#8B5CF6" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- learning spark -->
-  <path d="M 370 196 l 8 22 l 22 8 l -22 8 l -8 22 l -8 -22 l -22 -8 l 22 -8 Z" fill="#FACC15"/>
+  <path d="M 380 150 l 8 22 l 22 8 l -22 8 l -8 22 l -8 -22 l -22 -8 l 22 -8 Z" fill="#FACC15"/>
 </svg>

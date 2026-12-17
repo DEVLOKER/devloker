@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/logo.svg" width="140" alt="Loop K logo"></p>
+<p align="center"><img src="assets/logo.svg" width="140" alt="Devloker logo"></p>
 
-# Hi, I'm Khaled 👋
+# Hi, I'm Devloker 👋
 
 ### Software Engineer · TypeScript · Web · Mobile · Desktop
 
