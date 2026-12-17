@@ -10,7 +10,7 @@ I build complete products in TypeScript: NestJS and Node backends, React and Nex
 
 - 🏗️ Software engineer at **[FirstHSE](https://firsthse.com)**, a SaaS startup selling an enterprise Health, Safety & Environment platform (NestJS, React, MongoDB, Redis, Nx)
 - 📱 Shipping Android apps with Expo, including native Kotlin modules, Bluetooth and offline-first storage
-- 💼 Available for freelance work on [Upwork](https://www.upwork.com/freelancers/~01abb360bdb5d8e5df): 28 jobs, 100% Job Success, previously Top Rated
+- 💼 Open to freelance and contract work
 
 ## 🛠 Tech stack
 
@@ -42,9 +42,9 @@ I build complete products in TypeScript: NestJS and Node backends, React and Nex
 ## 💼 Experience
 
 **Software Engineer, [FirstHSE](https://firsthse.com)** · *Apr 2025 – present*
-**Freelance Software Engineer, Upwork** · *Nov 2020 – present*: 28 jobs, 100% JSS. Migrated a health web app from .NET Razor to NestJS and React. Turned 100+ Figma and XD designs into React.
+**Freelance Software Engineer** · *Nov 2020 – present*: 28 client projects. Migrated a health web app from .NET Razor to NestJS and React. Turned 100+ Figma and XD designs into React.
 **Software Developer, Scriptiha Group** · *Jan 2020 – Dec 2022*: Android paint app (5K+ downloads, 4.6★), RSA licensing system, React Native.
 
 ## 📫 Contact
 
-[Portfolio](https://www.dev-loker.com) · [LinkedIn](https://linkedin.com/in/dev-loker) · [Dev.to](https://dev.to/devloker) · [Upwork](https://www.upwork.com/freelancers/~01abb360bdb5d8e5df)
+[Portfolio](https://www.dev-loker.com) · [LinkedIn](https://linkedin.com/in/dev-loker) · [Dev.to](https://dev.to/devloker)
