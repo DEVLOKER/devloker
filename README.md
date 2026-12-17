@@ -17,11 +17,19 @@ TypeScript · React · Next.js · Node.js · NestJS · React Native / Expo · Po
 
 ## 🚀 Featured work
 
+**Live products**
+
 | Project | Stack | Highlights |
 |---|---|---|
 | **FirstHSE** | NestJS · React · Next.js · MongoDB · Redis | Enterprise HSE platform: real-time notifications, role-based access, audit trails, 350+ tests and CI/CD |
 | **Online booking system** | Next.js · PostgreSQL | Booking and admin dashboard for a kids' play venue (Arabic RTL), with capacity rules |
-| **Car Notes** | React Native · Expo · Bluetooth | Android car maintenance app that reads the car over Bluetooth OBD-II, with reminders and reports |
+
+**Mobile apps**
+
+| Project | Stack | Highlights |
+|---|---|---|
+| **Digitso** | React Native · Expo · TensorFlow.js | Code-breaking puzzle game with a trained AI opponent |
+| **Opéra Peinture** | Android · JavaScript | Paint simulator for a paint company: try colors and textures on walls, product catalog and coverage calculator. 5K+ downloads, 4.6★ on Google Play |
 
 ## 💼 Experience
 
