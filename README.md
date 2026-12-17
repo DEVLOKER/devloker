@@ -1,6 +1,8 @@
-<p align="center"><img src="assets/logo.svg" width="140" alt="Devloker logo"></p>
+<p align="center"><img src="assets/brand/banner.png" width="100%" alt="Devloker: Software Engineer, front end + back end"></p>
 
 # Hi, I'm Devloker 👋
+
+<img src="assets/brand/devloker-character.png" align="right" width="300" alt="Devloker character">
 
 ### Software Engineer · TypeScript · Web · Mobile · Desktop
 
