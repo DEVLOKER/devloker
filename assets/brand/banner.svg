@@ -8,7 +8,6 @@
 <path d="M 184 240 L 212 132 L 262 240 L 300 176 L 352 240" fill="none" stroke="#FB923C" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 184 284 L 212 384 L 262 284 L 290 370 L 334 284" fill="none" stroke="#38BDF8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 150 262 V 104 M 112 140 L 150 98 L 188 140 M 150 262 H 394" fill="none" stroke="#F8FAFC" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="520" y="250" font-family="Inter Display, Inter, Arial, sans-serif" font-weight="900" font-size="150" letter-spacing="2" fill="url(#tx)">DEVLOKER</text>
-<text x="526" y="320" font-family="JetBrains Mono, monospace" font-size="34" fill="#CBD5E1">Software Engineer · Front end + Back end</text>
-<text x="526" y="372" font-family="JetBrains Mono, monospace" font-size="30" fill="#64748B">// solving problems, always learning</text>
+<text x="520" y="268" font-family="Inter Display, Inter, Arial, sans-serif" font-weight="900" font-size="150" letter-spacing="2" fill="url(#tx)">DEVLOKER</text>
+<text x="528" y="335" font-family="JetBrains Mono, monospace" font-size="38" letter-spacing="6" fill="#CBD5E1">SOFTWARE ENGINEER</text>
 </svg>
